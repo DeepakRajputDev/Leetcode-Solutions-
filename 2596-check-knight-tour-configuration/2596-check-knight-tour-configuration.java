@@ -52,6 +52,7 @@ class Solution {
         }
         return false;
     }
+    
     public boolean checkValidGrid(int[][] grid) {
         if(grid[0][0] !=0) return false;
         return checkConfig(grid,0,0,0);
