@@ -151,6 +151,7 @@
 | [0007-reverse-integer](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0012-integer-to-roman) |
 | [0060-permutation-sequence](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0070-climbing-stairs) |
@@ -186,6 +187,7 @@
 | [0032-longest-valid-parentheses](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0044-wildcard-matching) |
+| [0062-unique-paths](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0085-maximal-rectangle) |
 | [0087-scramble-string](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0087-scramble-string) |
@@ -552,4 +554,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0069-sqrtx) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
