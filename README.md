@@ -77,6 +77,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0169-majority-element) |
 | [0174-dungeon-game](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0174-dungeon-game) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0212-word-search-ii](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0212-word-search-ii) |
@@ -141,6 +142,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0023-merge-k-sorted-lists) |
+| [0169-majority-element](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0169-majority-element) |
 | [0218-the-skyline-problem](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0218-the-skyline-problem) |
 | [0240-search-a-2d-matrix-ii](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0315-count-of-smaller-numbers-after-self) |
@@ -255,6 +257,7 @@
 | [0127-word-ladder](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0127-word-ladder) |
 | [0140-word-break-ii](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0149-max-points-on-a-line) |
+| [0169-majority-element](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0242-valid-anagram) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -419,6 +422,7 @@
 | [0015-3sum](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0018-4sum) |
+| [0169-majority-element](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0169-majority-element) |
 | [0218-the-skyline-problem](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0220-contains-duplicate-iii) |
 | [0242-valid-anagram](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0242-valid-anagram) |
@@ -491,6 +495,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0169-majority-element) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1603-design-parking-system](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/1603-design-parking-system) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -558,4 +563,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0062-unique-paths) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/D23-cell/Leetcode-Solutions-/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
